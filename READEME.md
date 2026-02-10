@@ -1,0 +1,2 @@
+## Notes
+The example dataset used is the AG News Samples from the OpenAI Cookbook: a CSV file with ~200 news article samples, including titles, descriptions, and labels (categories like World, Sports, Business, Sci/Tech). We'll embed the combined title + description using the sentence-transformers/all-MiniLM-L6-v2 model (384-dimensional vectors). This dataset is publicly available at: https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/data/AG_news_samples.csv

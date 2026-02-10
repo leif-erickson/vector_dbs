@@ -1,0 +1,6 @@
+sentence-transformers==2.2.2
+lancedb==0.1.0
+psycopg2-binary==2.9.9
+pandas==2.0.3
+requests==2.31.0
+numpy==1.24.3
